@@ -41,7 +41,7 @@ what are they about?"*, the agent:
 
 | File | Purpose |
 |------|---------|
-| `data_prep.py` | One-time pipeline: streams the dataset, keeps 300 English tickets, writes raw text files + `metadata.jsonl`. | (It's in the repo already but you can rerun and increase the dataset to test more extensively)
+| `data_prep.py` | One-time pipeline: streams the dataset, keeps 300 English tickets, writes raw text files + `metadata.jsonl`. (It's in the repo already but you can rerun and increase the dataset to test more extensively). | 
 | `data_access.py` | Single source of truth for where the data lives and how it's read (local filesystem **or** GCS). |
 | `tools.py` | The four agent tools as plain Python functions (`list_tickets`, `summarize_document`, `extract_core_issue`, `extract_entities`). |
 | `agent.py` | The ADK agent that wraps the tools and routes queries. Runnable interactively. |
