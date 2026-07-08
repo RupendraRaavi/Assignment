@@ -1,0 +1,6 @@
+Subject: Guidance on Secure EMR Integration
+
+Body:
+Dear Customer Support Team,
+
+I am looking for comprehensive instructions on how to securely connect EMR/PACS systems with IoT medical devices and telemedicine platforms. Ensuring this integration aligns with key data privacy and security standards such as HIPAA, GDPR, and ISO 27001 is essential. I would be grateful for recommended practices, protocols, and frameworks that can assist in meeting these compliance requirements efficiently. Furthermore, I seek advice on potential security vulnerabilities and strategies to mitigate associated risks during the integration process.

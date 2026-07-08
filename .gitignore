@@ -1,0 +1,6 @@
+/sample
+.env
+.adk/
+.venv/
+.DS_Store
+__pycache__/

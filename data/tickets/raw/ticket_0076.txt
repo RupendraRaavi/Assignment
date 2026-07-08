@@ -1,0 +1,8 @@
+Subject: Immediate Attention Required: Platform Downtime Disrupting Device Connectivity
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report concerning a critical outage in the platform services that is currently hindering device connectivity throughout operations. This issue has interrupted access to the SaaS platform, greatly affecting the functionality of barcode scanners, RAID controllers, and other vital daily tools.
+
+Initial diagnostics suggest that the root cause may be linked to failures in Kubernetes orchestration. We have attempted to mitigate the problem by restarting pods and redeploying microservices, but unfortunately, these measures have not resolved the issue. The problem persists.

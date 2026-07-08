@@ -1,0 +1,8 @@
+Subject: Guidelines for Incorporating Seagate Expansion Drives
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you in good health. I am seeking comprehensive instructions on how to effectively integrate Seagate Expansion Desktop 6TB drives into healthcare storage solutions. My main priority is to guarantee that data management and storage procedures fully adhere to HIPAA and GDPR standards.
+
+Could you please share your suggestions for the best configuration of these drives within a healthcare setting? In particular, I am keen to learn about secure setup options that can assist in maintaining compliance.

@@ -1,0 +1,8 @@
+Subject: Issue Diagnosis
+
+Body:
+Dear Customer Support,
+
+I am reaching out to request help with problems faced by our large-scale data analysis platform. Recently, the system has been experiencing frequent delays and occasional failures in data processing tasks, which significantly disrupts our analytics operations. Despite efforts to optimize queries and modify resource distribution, the issues continue.
+
+Could you please assist us in pinpointing the underlying cause of these performance problems? Moreover, any recommended configuration adjustments or best practices that could improve system stability would be appreciated.

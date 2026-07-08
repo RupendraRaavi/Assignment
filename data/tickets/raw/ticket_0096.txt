@@ -1,0 +1,8 @@
+Subject: Mac Mini System Instability
+
+Body:
+Dear Customer Support,
+
+I am encountering frequent crashes with my Mac Mini, particularly when engaged in video editing activities. The crashes tend to happen during demanding tasks, leading me to suspect potential causes such as thermal throttling or overload of system resources. I have already tried reinstalling the video editing software and updating relevant drivers, but the issue persists despite these efforts.
+
+These disruptions greatly affect my workflow efficiency. Could you please assist in diagnosing the underlying cause?

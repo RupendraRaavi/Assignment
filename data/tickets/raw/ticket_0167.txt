@@ -1,0 +1,6 @@
+Subject: Connectivity Problem with Network Equipment
+
+Body:
+Dear Support Team,
+
+Our marketing department is facing recurring disconnections and sluggish internet performance on various devices. This issue began following recent hardware enhancements, and we suspect it could be related to a switch malfunction or misconfigured network parameters. We have already attempted to resolve the problem by restarting the affected devices, verifying cable connections, and updating the switch's firmware. Unfortunately, these efforts did not remedy the situation. We would be grateful for prompt assistance to diagnose and resolve this matter.

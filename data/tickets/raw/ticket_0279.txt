@@ -1,0 +1,8 @@
+Subject: Cloud SaaS Sales Platform Incident Report
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding an incident that took place on the Cloud SaaS sales platform. Recently, we faced multiple problems that hindered our ability to manage sales processes effectively. The platform experienced an unanticipated outage, which interrupted access to essential sales data and reporting tools.
+
+Specifically, the incident started on the afternoon of April 20th and lasted around three hours. During this period, we were unable to retrieve sales reports, update client records, or generate necessary documents.

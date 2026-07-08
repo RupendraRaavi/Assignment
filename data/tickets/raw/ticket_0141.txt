@@ -1,0 +1,8 @@
+Subject: Problem
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am reaching out to highlight a recurring problem with PowerPoint 2021 related to real-time collaborative editing. Even after following the recommended procedures to set the correct permissions for all participants, I am consistently experiencing failures when attempting to edit presentations simultaneously.
+
+The main issue involves delayed updates, where changes made by one user appear immediately on their screen but are not reflected on others'. In some cases, edits are entirely lost.

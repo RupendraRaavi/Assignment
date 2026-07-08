@@ -1,0 +1,4 @@
+Subject: Issue Affecting Several Devices
+
+Body:
+Facing system interruptions due to an incident involving various devices. The problem seems linked to a security conflict caused by misconfigurations and SOC oversight in device integrations. The security team examined logs and identified malicious activity. Please advise on the subsequent actions.

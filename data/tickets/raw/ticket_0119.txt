@@ -1,0 +1,8 @@
+Subject: Client Reporting Dashboard Refresh Issue
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am reaching out to highlight a problem with the client reporting dashboard. Over the past few days, I have observed that the dashboard is not updating as expected. The displayed data remains static and does not reflect recent activity metrics that are vital for our ongoing projects.
+
+We depend significantly on the dashboard for accurate and prompt reporting, and this disruption affects our ability to make well-informed decisions. I have tried basic troubleshooting methods such as refreshing the page and clearing cache, but the issue persists.

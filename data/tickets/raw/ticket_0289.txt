@@ -1,0 +1,10 @@
+Subject: Critical Problem with Automated Rebalancing System
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to report an issue with the automated rebalancing system that has recently impacted my account. The system appears to be executing rebalancing activities as expected, yet it has resulted in notable discrepancies in my portfolio allocations. This has adversely affected the overall investment strategy and account performance.
+
+Could you please prioritize investigating this matter and provide insights into what might be causing the problem? Additionally, step-by-step guidance on how to resolve the issue in the meantime would be highly appreciated.
+
+Thank you for your prompt attention.

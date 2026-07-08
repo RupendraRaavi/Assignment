@@ -1,0 +1,8 @@
+Subject: Urgent: Cannot Submit Performance Marketing Analytics Report Due to Data Lake Issue
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to request urgent help with a problem I am facing when trying to upload the performance marketing analytics report. The submission process keeps failing, seemingly because of an issue with the data lake integration. Specifically, the system cannot process the report because it appears the data lake connection is broken, possibly due to recent changes in the schema.
+
+To troubleshoot, I have already attempted several steps, including reconnecting the data.

@@ -1,0 +1,8 @@
+Subject: Problems Linking Microsoft Word VPN Router
+
+Body:
+Dear Customer Support Team,
+
+I hope this message finds you well. I am reaching out to request help with ongoing connection problems I am facing while setting up the Microsoft Word VPN router. Over the past few days, I have experienced major obstacles that have prevented me from working efficiently, leading to significant inconvenience.
+
+Specifically, when trying to save documents directly to a network location through Microsoft Word connected via VPN, the application either becomes unresponsive or displays error messages related to the network.

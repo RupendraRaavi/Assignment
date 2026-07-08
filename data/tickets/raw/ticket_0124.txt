@@ -1,0 +1,8 @@
+Subject: Compatibility Issue
+
+Body:
+Dear Customer Support,
+
+I am writing to report a problem related to device incompatibility with healthcare software systems. Recently, I tried to connect a device with various healthcare software platforms but faced ongoing issues that hinder proper operation. Despite adhering to the recommended setup procedures and updating the device firmware to the latest version, the software does not recognize or communicate with the device effectively.
+
+This incompatibility affects my ability to use essential healthcare applications that are crucial for my needs.

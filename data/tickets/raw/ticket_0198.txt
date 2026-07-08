@@ -1,0 +1,8 @@
+Subject: Sales Query
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am reaching out to inquire about the architecture of the SaaS platform as part of a potential purchase decision for our company. Gaining insight into the technical specifications and features of the platform is essential for us to determine how well it meets our business needs and technical criteria.
+
+Specifically, I would like to understand the core infrastructure of the SaaS solution, including its scalability, security protocols, and integration options. Could you please provide comprehensive details about the platform?

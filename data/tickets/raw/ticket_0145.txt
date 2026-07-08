@@ -1,0 +1,6 @@
+Subject: Connectivity Difficulties Across Multiple Devices
+
+Body:
+Dear Customer Support,
+
+We are currently experiencing connectivity problems impacting several devices within the healthcare provider network, such as headsets, NAS systems, MacBook Pro laptops, and other vital equipment. These disruptions are severely affecting our daily operations. We suspect that recent changes to security settings or software updates may have triggered these issues. Despite initial troubleshooting efforts like restarting the devices and attempting reconnections, the problems persist without any improvement.

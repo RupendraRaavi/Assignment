@@ -1,0 +1,8 @@
+Subject: Query About Security Standards and Practices
+
+Body:
+Dear Customer Support Team,
+
+I am seeking comprehensive details concerning the security standards compliance necessary when connecting Windows-based smart medical dispensers with Electronic Medical Records (EMR), Picture Archiving and Communication System (PACS), and telehealth services. Confirming full compliance with HIPAA and GDPR is vital as our organization aims to expand our digital health infrastructure.
+
+Specifically, I would like to learn about the recommended security protocols to be applied during the integration process.

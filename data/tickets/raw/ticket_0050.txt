@@ -1,0 +1,8 @@
+Subject: Network Connectivity Problems
+
+Body:
+Dear Customer Support Team,
+
+I am seeking help regarding my QNAP NAS device, which has recently been facing serious issues with data access due to connectivity problems. Over the past few days, I have experienced frequent disconnections, making it difficult to access stored files and significantly disrupting my workflow.
+
+Initially, the device was operating normally, but the network connection now appears unreliable. I have attempted multiple reboots of the NAS and the network router, but the issues continue. Sometimes, the NAS recognizes the computer; at other times, it does not.

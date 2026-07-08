@@ -1,0 +1,8 @@
+Subject: Performance Concerns on Cloud SaaS Service
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a significant performance concern with the Cloud SaaS platform. Over recent days, our team has observed frequent slowdowns and sporadic delays when trying to access essential features, which has disrupted daily workflows. These interruptions have caused notable inconvenience and have negatively affected our productivity.
+
+In particular, the platform's response times have markedly increased, with pages taking several minutes to load entirely. This issue has been noticed across multiple users and various functionalities.

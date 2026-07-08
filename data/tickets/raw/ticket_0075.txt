@@ -1,0 +1,8 @@
+Subject: Immediate Help Needed: Major Data Lake Access Problem
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am reporting a critical problem with the connectivity to our big data repository. Over recent days, we have been unable to maintain stable links to the data lake, which has significantly disrupted our data processing operations and overall efficiency.
+
+The connectivity problems seem to be sporadic and are happening more frequently. At times, the connection drops unexpectedly, causing our data ingestion processes to fail partway through. I have already attempted basic troubleshooting measures.

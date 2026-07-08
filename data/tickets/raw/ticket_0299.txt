@@ -1,0 +1,8 @@
+Subject: Network Connectivity Problem
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a persistent issue with device connections across the network. The problem seems to have arisen recently and may be related to a misconfiguration following the latest update to our network security settings. These connectivity disruptions are significantly impacting our operations, affecting numerous devices at the same time.
+
+Our Security Operations Center (SOC) and DevSecOps teams are currently investigating the matter through continuous diagnostics and penetration testing.

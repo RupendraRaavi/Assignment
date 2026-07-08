@@ -1,0 +1,8 @@
+Subject: Multiple Product Disruptions Impacting Services
+
+Body:
+Dear Support Team,
+
+We are currently facing several disruptions across our products that are affecting scanning capabilities, device connectivity, and access to cloud features. These issues seem to be connected to a failure in the Kubernetes orchestration CI/CD pipeline. We have attempted to resolve the problem by restarting services and redeploying the impacted pods, but the issues continue. We urgently need assistance to identify the root cause and restore full operational functionality.
+
+Thank you for your prompt attention to this matter.

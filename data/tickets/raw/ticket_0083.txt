@@ -1,0 +1,8 @@
+Subject: Urgent: Extensive Service Outage Affecting SaaS Platform
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a widespread outage impacting the SaaS platform. Several hardware and software components have been affected, with the incident possibly involving critical elements such as Kubernetes, the CI/CD pipeline, and resource allocation failures. This disruption is significantly impairing operational functions and demands prompt action.
+
+Our initial diagnostics were conducted swiftly and identified the issue; however, a solution has not yet been found. The symptoms indicate that the problem could be related to

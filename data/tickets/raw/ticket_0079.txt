@@ -1,0 +1,8 @@
+Subject: Inconsistency in Billing Charges
+
+Body:
+Dear Customer Support,
+
+I am submitting a report regarding a billing inconsistency observed in the June invoice from the marketing firm. It seems there is an unexpected fee linked to a product package that we did not anticipate. I have carefully examined the account activity and compared it with recent invoices to confirm the charges are correct. Despite these efforts, the problem persists.
+
+We believe there might be a calculation error stemming from the automated billing system or a misassignment of the product SKU, which could have led to this discrepancy. This issue has caused some confusion and concern.

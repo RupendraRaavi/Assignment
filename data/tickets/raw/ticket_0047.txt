@@ -1,0 +1,6 @@
+Subject: Several Critical Devices Experiencing Network Failures
+
+Body:
+Dear Support Team,
+
+We are currently facing multiple essential hardware failures that are significantly disrupting our live analytics rebalancing processes. Despite performing reboots on key systems and initial troubleshooting steps involving hardware and software adjustments, the devices remain unresponsive. We suspect the root cause may be linked to a network configuration issue. We urgently need your help to diagnose and resolve this problem to prevent further operational disruptions. Please advise on the next steps to fully restore our systems.

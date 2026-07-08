@@ -1,0 +1,8 @@
+Subject: Inquiry about Product Integration Procedures and Security Protocols for Healthcare Deployment
+
+Body:
+Dear Support Team,
+
+I am reaching out to request detailed instructions on integrating automated cleaning robots with NAS systems within healthcare settings. Our organization is in the process of deploying these technologies across multiple healthcare facilities and wants to ensure that the implementation complies with applicable regulatory and security standards.
+
+In particular, we are looking for comprehensive product integration guidelines to facilitate the seamless addition of these devices into our existing healthcare infrastructure. This should include suggested configurations, network specifications, and best security practices.

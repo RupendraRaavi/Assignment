@@ -1,0 +1,8 @@
+Subject: Severe Service Disruption Detected in EMR Platform
+
+Body:
+Dear Support Team,
+
+We have discovered a severe disruption affecting the EMR/PACS connections, seemingly due to a network failure that may also indicate a security breach. Preliminary assessments by the SOC DevSecOps teams revealed immediate vulnerabilities. We are continuing to monitor the situation to ensure the system's security and stability. We urgently seek your help in diagnosing and resolving the problem to restore normal operations as swiftly as possible. Kindly keep us updated on your findings and recommended measures.
+
+Thank you for promptly notifying us about this critical issue impacting EMR/PACS integration. We are escalating the matter to our network security specialists for immediate investigation. Please keep us posted on the progress and suggested actions. If possible, provide recent system logs and details of affected endpoints to assist with the analysis.

@@ -1,0 +1,12 @@
+# Core AI / GCP dependencies
+google-adk==2.4.0                 # agent framework (orchestrates the tools)
+google-genai==2.10.0              # Gemini via Vertex AI (summaries + extraction)
+google-cloud-language==2.21.0     # Natural Language API (entities + sentiment)
+google-cloud-storage==3.12.1      # publish the dataset to GCS (upload_to_gcs.py)
+pydantic==2.13.4                  # structured-output schema for extract_core_issue
+python-dotenv==1.2.2              # load GCP config from .env
+
+# Data prep + EDA
+datasets==5.0.0                   # stream the source dataset from Hugging Face
+pandas==3.0.3                     # EDA (eda.ipynb)
+matplotlib==3.11.0                # EDA charts (eda.ipynb)

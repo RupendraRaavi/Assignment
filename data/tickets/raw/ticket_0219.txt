@@ -1,0 +1,8 @@
+Subject: Service Disruption Notice
+
+Body:
+Dear Customer Support,
+
+I am submitting a report concerning a significant service disruption currently impacting several connected devices within our infrastructure. The root cause seems to be a failure in Kubernetes orchestration within our microservices setup. Although we have attempted to restart the affected pods initially, the issue remains unresolved. Multiple teams are engaged in troubleshooting, but a definitive solution has not yet been found.
+
+This outage critically hampers customer experience and operational continuity. We are actively monitoring the system.

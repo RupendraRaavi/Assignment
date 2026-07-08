@@ -1,0 +1,8 @@
+Subject: Failure in High-Intensity Projector Automation Process
+
+Body:
+Dear Support Team,
+
+I am submitting a report regarding an issue with the automation process of our high-brightness projector system. Recently, I have experienced repeated failures in the automation sequence, which has severely impacted our operations. The workflow seems to abruptly stop without any clear error messages or logs to identify the underlying cause.
+
+This problem is critical as it affects our project deadlines; automation is vital for ensuring consistent performance and scheduling of the projector system. I have already attempted basic troubleshooting, including restarting the system.

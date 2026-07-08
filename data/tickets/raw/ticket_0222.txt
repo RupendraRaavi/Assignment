@@ -1,0 +1,8 @@
+Subject: Performance Concern with Cloud-Native SaaS Service
+
+Body:
+Dear Support Team,
+
+I am reaching out to report a slowdown experienced on our cloud-native SaaS platform. Over the past few days, the application has been operating noticeably more slowly than usual, which hampers our ability to complete essential tasks efficiently. I have checked our local network hardware, which appears to be functioning normally, indicating that the issue might be on the platform's side.
+
+Could you please look into this matter promptly and provide updates on the cause and the estimated time for resolution? The reduced performance is affecting our productivity, so a timely response would be appreciated.

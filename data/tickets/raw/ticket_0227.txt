@@ -1,0 +1,8 @@
+Subject: Connectivity Problems Across Multiple Devices
+
+Body:
+Dear Customer Support Team,
+
+I'm facing a major issue with several devices connected to the network. They suddenly stopped responding to remote commands, and the local network connection has become unreliable. I initially thought it was a temporary glitch and rebooted the devices, but the issues continue.
+
+Based on my observations, the problem could be related to a failure in the network switch or firmware conflicts affecting the devices connected to the switch. I checked all physical connections, and they seem secure, so loose cables are unlikely the cause.

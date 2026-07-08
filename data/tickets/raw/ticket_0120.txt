@@ -1,0 +1,8 @@
+Subject: Connectivity Problems with USB-C Ethernet Adapter After Recent Network Update
+
+Body:
+Dear Support Team,
+
+I am submitting a report regarding network connection issues with my devices following the latest Ubuntu system update. Specifically, the Anker USB-C Ethernet Adapter, Logitech StreamCam, and MacBook Pro are impacted. After the update, these devices initially functioned correctly but now cannot maintain a stable internet connection.
+
+I have already tried rebooting the system and reinstalling the necessary drivers for the Ethernet adapter and Logitech StreamCam, but the problem persists, indicating a possible compatibility issue.

@@ -1,0 +1,8 @@
+Subject: Request for Help with Robot Vacuum Scheduling
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am writing to request assistance with a problem I am facing with the scheduling feature of my robot vacuum. Despite multiple attempts to set cleaning times through the mobile application, the vacuum does not start cleaning at the designated hours. This has caused inconvenience as I depend heavily on automated cleaning to maintain my home.
+
+I have ensured that the device firmware and the app are updated to the latest versions and have also tried resetting the device.

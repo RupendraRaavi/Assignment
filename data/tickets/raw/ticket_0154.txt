@@ -1,0 +1,8 @@
+Subject: Query About Compatibility of Integration
+
+Body:
+Dear Customer Support Team,
+
+I hope this message finds you well. I am writing to request detailed information about the integration capabilities of the investment analytics platform. Specifically, I am interested in understanding whether the platform supports incorporating Python-based machine learning models. Our team aims to implement customized, rule-driven strategies that depend heavily on real-time analytics and smooth interaction with machine learning algorithms developed in Python.
+
+Could you please advise on the setup requirements needed to achieve this?

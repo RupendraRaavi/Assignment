@@ -1,0 +1,109 @@
+{
+  "sample_size": 10,
+  "category_accuracy_exact": 0.3,
+  "category_accuracy_grouped": 0.7,
+  "category_groups": {
+    "Technical Support": "Technical",
+    "IT Support": "Technical",
+    "Product Support": "Technical",
+    "Service Outages and Maintenance": "Technical",
+    "Billing and Payments": "Billing",
+    "Sales and Pre-Sales": "Sales",
+    "Returns and Exchanges": "Returns",
+    "Customer Service": "General",
+    "General Inquiry": "General",
+    "Human Resources": "General"
+  },
+  "rows": [
+    {
+      "ticket_id": "ticket_0001",
+      "gold_category": "Technical Support",
+      "predicted_category": "Service Outages and Maintenance",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0002",
+      "gold_category": "Returns and Exchanges",
+      "predicted_category": "Sales and Pre-Sales",
+      "exact_correct": false,
+      "gold_group": "Returns",
+      "predicted_group": "Sales",
+      "group_correct": false
+    },
+    {
+      "ticket_id": "ticket_0003",
+      "gold_category": "Billing and Payments",
+      "predicted_category": "Billing and Payments",
+      "exact_correct": true,
+      "gold_group": "Billing",
+      "predicted_group": "Billing",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0004",
+      "gold_category": "Sales and Pre-Sales",
+      "predicted_category": "Sales and Pre-Sales",
+      "exact_correct": true,
+      "gold_group": "Sales",
+      "predicted_group": "Sales",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0005",
+      "gold_category": "Technical Support",
+      "predicted_category": "Sales and Pre-Sales",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Sales",
+      "group_correct": false
+    },
+    {
+      "ticket_id": "ticket_0006",
+      "gold_category": "Service Outages and Maintenance",
+      "predicted_category": "Service Outages and Maintenance",
+      "exact_correct": true,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0007",
+      "gold_category": "Technical Support",
+      "predicted_category": "IT Support",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0008",
+      "gold_category": "Product Support",
+      "predicted_category": "IT Support",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0009",
+      "gold_category": "IT Support",
+      "predicted_category": "Technical Support",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0010",
+      "gold_category": "Product Support",
+      "predicted_category": "Sales and Pre-Sales",
+      "exact_correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Sales",
+      "group_correct": false
+    }
+  ]
+}

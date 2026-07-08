@@ -1,0 +1,8 @@
+Subject: Network Notification
+
+Body:
+Customer Support Team,
+
+While performing standard surveillance in the Security Operations Center (SOC), atypical network behavior was observed within the EMR/PACS integrated platforms. This irregularity could suggest a possible breach attempt, requiring prompt examination. As part of the initial assessment, an alert review was carried out, and internal investigative steps have begun to determine the underlying cause and the extent of the activity.
+
+We kindly ask for your help in analyzing the situation, confirming system stability, and implementing necessary measures.

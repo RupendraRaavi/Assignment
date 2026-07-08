@@ -1,0 +1,6 @@
+Subject: Login Problem on Windows 10
+
+Body:
+Dear Customer Support,
+
+I'm facing difficulties when trying to access my Windows 10 Pro device. Each login attempt results in the system either hanging or displaying an error message that blocks access. I've rebooted several times and checked that my keyboard functions correctly, but the issue continues. This problem is significantly affecting my work since I can't open files or use applications. Could you please help me resolve this login issue as soon as possible? Here are some troubleshooting steps I've taken.

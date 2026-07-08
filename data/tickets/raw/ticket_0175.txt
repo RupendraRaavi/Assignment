@@ -1,0 +1,4 @@
+Subject: Notification of Several Service Interruptions
+
+Body:
+Currently facing several service disruptions that are impacting the functionality of medical devices and productivity applications. The underlying cause is still unclear but may involve a security compromise or integration issues. Our 24/7 Security Operations Center monitoring initially addressed the problem. Prompt support is needed to avoid further impact.

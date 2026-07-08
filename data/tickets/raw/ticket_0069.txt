@@ -1,0 +1,8 @@
+Subject: Difficulty Connecting VR Controller
+
+Body:
+Dear Support Team,
+
+I hope this message reaches you well. I am reaching out for help regarding an issue with my VR controller. Recently, I have been unable to synchronize the controller with my headset. Despite trying multiple times, the device does not seem to connect or sync correctly.
+
+I have attempted various troubleshooting methods, including restarting both the headset and controller, verifying firmware updates, and ensuring that the batteries are fully charged. Regrettably, none of these actions have resolved the issue. The controller simply appears in the list without pairing successfully.

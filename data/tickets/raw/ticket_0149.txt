@@ -1,0 +1,8 @@
+Subject: Immediate Attention Needed: Centralized Account Management System Outage
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to report a critical problem affecting the Centralized Account Management System. Over the past several hours, the platform has been entirely unreachable, greatly hampering our capacity to oversee user accounts, execute vital administrative functions, and ensure continuous service operations.
+
+This failure is causing major workflow interruptions, preventing us from updating account information, resetting passwords, and synchronizing user data across systems.

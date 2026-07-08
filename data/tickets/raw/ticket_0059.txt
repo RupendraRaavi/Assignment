@@ -1,0 +1,10 @@
+Subject: Issue Notification
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a service disruption affecting our cloud-based SaaS platform. We've noticed sporadic interruptions that hinder our ability to fully access the platform's features. These disruptions are causing workflow delays and impacting overall efficiency.
+
+Could you please provide an update on the current status of this issue and an estimated timeframe for resolution? Additionally, any recommended measures to reduce the impact would be greatly appreciated.
+
+Thank you for your prompt attention to this matter. I look forward to your response.

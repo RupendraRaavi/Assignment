@@ -1,0 +1,6 @@
+Subject: Issue Affecting Cloud Software Service
+
+Body:
+Dear Customer Support Team,
+
+We are presently encountering a major outage impacting our cloud-based software service. Several clients have reported access problems, which seem to have resulted from a recent deployment involving new Kubernetes resource allocations across various microservices. We have already performed immediate rollback and restarted the affected pods; however, these actions did not fully resolve the issue. We urgently need assistance to diagnose and mitigate the disruption quickly to restore normal service for our users.

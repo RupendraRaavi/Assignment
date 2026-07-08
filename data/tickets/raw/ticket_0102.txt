@@ -1,0 +1,8 @@
+Subject: Immediate Attention Needed: Multiple Units Experiencing Connectivity Performance Problems
+
+Body:
+Dear Support Team,
+
+I am submitting a report concerning a significant problem impacting several hardware and software units within our environment. Over the past few days, we have noticed ongoing performance issues related to access across multiple devices. These problems appear to coincide with recent security setting adjustments made as part of our routine update processes.
+
+Initially, I carried out basic troubleshooting procedures such as rebooting the affected units and checking network connections. Regrettably, these actions did not resolve the issues.

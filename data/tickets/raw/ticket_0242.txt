@@ -1,0 +1,8 @@
+Subject: Report of System Incident
+
+Body:
+Dear Customer Support Team,
+
+I hope this message reaches you well. I am writing to report a significant issue observed across multiple cross-functional Agile teams using the SaaS platform. Over the past few days, I have noticed sporadic outages that are disrupting the platform, greatly hindering our ability to deliver continuous service to users.
+
+The primary cause seems connected to the Kubernetes orchestration within our infrastructure. Specifically, the platform's microservices, which are managed through Kubernetes, are experiencing unexpected downtime.

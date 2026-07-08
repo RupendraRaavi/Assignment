@@ -1,0 +1,6 @@
+Subject: Repeated Connection Interruptions During Chromebook Login
+
+Body:
+Dear Customer Support Team,
+
+I am facing frequent disconnections when trying to access cloud-based applications on my Chromebook. This problem hampers my ability to view real-time analytics dashboards that are essential for my workflow. The issue appears to have begun after recent operating system updates. I have already tried basic troubleshooting measures such as resetting network configurations, but the problem remains unresolved. Since maintaining a stable connection is crucial for my tasks, I would be grateful for your assistance in resolving this issue.

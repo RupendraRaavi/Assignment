@@ -1,0 +1,13 @@
+Subject: Documentation Request
+
+Body:
+Dear Customer Support,
+
+I am seeking comprehensive documentation on the architecture of the SaaS platform. I am particularly keen on understanding how microservices are integrated, the CI/CD workflows, and how Agile teams coordinate development, testing, and DevOps activities, especially in relation to tenant segregation. This information is vital for our team to better synchronize our processes and facilitate effective collaboration.
+
+Could you kindly provide the relevant documentation or direct me to suitable resources?
+
+Thank you for your assistance.
+
+Best regards,
+[Your Name]

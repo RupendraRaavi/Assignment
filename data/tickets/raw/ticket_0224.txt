@@ -1,0 +1,8 @@
+Subject: Intermittent Malfunctions Across Several Devices
+
+Body:
+Dear Customer Support Team,
+
+I am writing to report a persistent problem impacting multiple units within the network. These devices are experiencing sporadic failures that interfere with normal functioning. The symptoms indicate that the cause might be linked to network instability or power fluctuations, which could negatively influence connected systems.
+
+To attempt resolution, I have already performed initial troubleshooting procedures such as rebooting the devices and inspecting cable connections. Regrettably, these actions did not resolve the issue.

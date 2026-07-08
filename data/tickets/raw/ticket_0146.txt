@@ -1,0 +1,6 @@
+Subject: Touchscreen Display Detecting Inputs
+
+Body:
+Customer Support,
+
+I am facing a problem with a touchscreen display not recognizing touch commands during a live client campaign demonstration. The issue started immediately after a recent system upgrade. I have tried rebooting the display and reconnecting the cables, but the problem remains. Error messages appear, although everything else seems to be operating normally. Since the demo is critical, I would appreciate quick assistance in resolving this issue. Please suggest additional troubleshooting steps or solutions.

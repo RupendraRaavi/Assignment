@@ -1,0 +1,8 @@
+Subject: Immediate Attention Needed: Microservice Outages Disrupting SaaS System
+
+Body:
+Dear Customer Support Team,
+
+I am writing to notify you of a critical issue impacting the functionality of our cloud-based SaaS platform. We are experiencing sporadic failures across multiple microservices that are essential for the platform's operations. These failures appear to be linked to potential problems within the Kubernetes orchestration environment.
+
+For context, our platform depends heavily on a microservices architecture deployed within a Kubernetes cluster. Over recent days, we've observed certain pods shutting down unexpectedly, leading to service interruptions.

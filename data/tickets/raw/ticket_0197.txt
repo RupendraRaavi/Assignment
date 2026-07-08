@@ -1,0 +1,8 @@
+Subject: Immediate Help Needed for KVM Switch Connectivity Issue
+
+Body:
+Dear Support Team,
+
+I am reaching out to seek urgent help regarding a problem with my KVM switch. Recently, I have been experiencing ongoing connection problems that significantly disrupt my workflow. The KVM switch fails to detect several connected peripherals, leading to interruptions and making it difficult to switch between systems smoothly.
+
+The issue started several days ago, with the keyboard and mouse connected to the KVM switch becoming sporadically unresponsive. Moreover, the monitor consistently exhibits the same problem.

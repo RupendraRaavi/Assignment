@@ -1,0 +1,8 @@
+Subject: Peripheral Device Problems
+
+Body:
+Dear Customer Support,
+
+I am submitting a report regarding multiple hardware and software challenges with my computer peripherals. These issues involve frequent disconnections, unresponsiveness, and compatibility conflicts that considerably hinder my workflow. Despite trying basic troubleshooting methods such as reconnecting devices, updating drivers, and rebooting the system, the problems remain.
+
+In particular, the keyboard occasionally becomes unresponsive, the mouse behaves unpredictably, and the external monitor sometimes does not display properly. Additionally, there are software-related concerns.

@@ -1,0 +1,10 @@
+Subject: Network Connectivity Concerns
+
+Body:
+Dear Customer Support,
+
+We are currently facing connectivity performance problems across several devices in different departments. The affected equipment includes dash cameras, iMac computers, audio interfaces, and networking hardware. These issues started after recent updates to our network infrastructure.
+
+We have already tried rebooting the impacted devices and the network switch, but the problems remain. The disruptions are hindering our daily activities, and we urgently need help to identify and fix the underlying cause.
+
+Could you please

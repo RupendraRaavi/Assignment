@@ -1,0 +1,8 @@
+Subject: Malfunction
+
+Body:
+Dear Customer Support,
+
+I am submitting a report concerning a critical problem encountered by the Creative Studio Analytics team following the latest system update. Several essential devices, such as scanners, headsets, and workstations, have ceased to function correctly. I suspect the issue may be related to driver conflicts introduced during the update.
+
+Our team has already attempted basic troubleshooting steps, including rebooting the affected systems and reinstalling drivers; unfortunately, these measures did not resolve the problem. The devices continue to be unresponsive.

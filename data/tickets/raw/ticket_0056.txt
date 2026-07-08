@@ -1,0 +1,8 @@
+Subject: Critical Security Breach in Telehealth Platforms
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to urgently highlight a severe security breach impacting our telehealth systems. Recently, we detected abnormal activities that could indicate a security intrusion, potentially jeopardizing confidential patient information and hindering service operations. Due to the vital importance of telehealth services, it is crucial that this issue is addressed without delay.
+
+We kindly request a comprehensive investigation to determine the root cause and identify any vulnerabilities that may have been exploited. Furthermore, please

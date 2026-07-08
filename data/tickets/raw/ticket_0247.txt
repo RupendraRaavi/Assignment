@@ -1,0 +1,8 @@
+Subject: Internet Connectivity Interruption
+
+Body:
+Dear Support Team,
+
+I am submitting a report regarding a significant disruption in the Wi-Fi service that is currently impacting several employees in the office. This outage has resulted in the loss of wireless access on multiple devices, greatly hindering our ability to manage accounts and oversee ongoing campaigns efficiently.
+
+The problem started unexpectedly, with no prior notice through scheduled maintenance alerts. I suspect the issue might be due to a faulty network adapter or ongoing maintenance work.

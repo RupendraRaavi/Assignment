@@ -1,0 +1,4 @@
+Subject: Immediate Support Requested for Cloud-Native Outage
+
+Body:
+Dear Support Team, we are currently facing an issue with our cloud-native SaaS environment. Kindly look into this matter and resolve it as soon as possible. We appreciate your prompt response.

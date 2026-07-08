@@ -1,0 +1,4 @@
+Subject: System Disruption
+
+Body:
+Facing repeated service interruptions across several devices impacting workflow. Restarting devices and checking internet connectivity have not resolved the problem. The root cause remains uncertain, possibly linked to the network infrastructure. Prompt support needed.

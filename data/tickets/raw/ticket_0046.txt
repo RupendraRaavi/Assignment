@@ -1,0 +1,8 @@
+Subject: Network Connectivity Problems Impacting Medical Equipment
+
+Body:
+Dear Support Team,
+
+I am writing to report a critical problem affecting several linked healthcare devices on our network. These devices are currently facing severe connectivity and performance issues, which are disrupting our daily activities. I suspect that recent updates to security policies or modifications to network configurations may be the cause.
+
+In an effort to resolve the issue, I have already restarted the affected equipment and thoroughly reviewed the network settings; however, the problem continues without any improvement.

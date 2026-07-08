@@ -1,0 +1,35 @@
+=== EVALUATION REPORT ===
+
+Sample size: 10 tickets
+
+1. CATEGORY ACCURACY (quantitative; gold = dataset 'queue')
+   Exact-match accuracy:   30% (3/10)
+   Group-level accuracy:   70% (7/10)
+
+   ticket       gold                     predicted                exact  group
+   ticket_0001  Technical Support        Service Outages and Maintenance .      Y
+   ticket_0002  Returns and Exchanges    Sales and Pre-Sales      .      .
+   ticket_0003  Billing and Payments     Billing and Payments     Y      Y
+   ticket_0004  Sales and Pre-Sales      Sales and Pre-Sales      Y      Y
+   ticket_0005  Technical Support        Sales and Pre-Sales      .      .
+   ticket_0006  Service Outages and Maintenance Service Outages and Maintenance Y      Y
+   ticket_0007  Technical Support        IT Support               .      Y
+   ticket_0008  Product Support          IT Support               .      Y
+   ticket_0009  IT Support               Technical Support        .      Y
+   ticket_0010  Product Support          Sales and Pre-Sales      .      .
+
+2. SUMMARY SAMPLES (qualitative)
+   [ticket_0001] The customer cannot access their account settings because the management portal is offline. They need an update on the outage, an estimated resolution time, and any alternative ways to manage their account.
+   [ticket_0002] The customer needs detailed information about the smart home integration products' compatibility with popular platforms like Amazon Alexa, Google Assistant, and Apple.
+   [ticket_0003] The customer needs clarification on their billing and payment procedures due to observed inconsistencies. They are requesting details on their billing cycle (start and end dates), accepted payment options, and any potential extra charges.
+
+3. ENTITY EXAMPLE (qualitative; NER vs generative)
+   [ticket_0001] sentiment=-0.4, 20 entities
+      OTHER          Subject
+      OTHER          Account Disruption
+      OTHER          account management portal
+      OTHER          Body
+      ORGANIZATION   Customer Support Team
+      OTHER          problem
+      OTHER          outage
+      OTHER          times

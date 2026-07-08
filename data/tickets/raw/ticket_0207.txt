@@ -1,0 +1,8 @@
+Subject: Trouble Logging into QuickBooks Online
+
+Body:
+Dear Customer Support,
+
+I'm encountering difficulties accessing QuickBooks Online on my macOS and iOS devices. It appears to be related to synchronization errors that started after recent OS updates. Despite rebooting my devices and clearing my browser cache, the problem remains, preventing me from entering my account.
+
+This issue significantly disrupts my workflow, as I depend heavily on QuickBooks for financial management. I would be grateful for your help in diagnosing and resolving this matter.

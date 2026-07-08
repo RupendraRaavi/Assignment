@@ -1,0 +1,8 @@
+Subject: Immediate Help Needed for HTC Vive Cosmos Headset Connection Problem
+
+Body:
+Dear Customer Support,
+
+I am seeking assistance regarding a connectivity problem with my HTC Vive Cosmos headset. Despite following the standard setup guidelines, the headset cannot establish a consistent link with my PC. The issue persists across various USB and HDMI ports, and attempts with different cables have also been unsuccessful.
+
+This problem started after a routine software update, and since then, the headset frequently disconnects and fails to reconnect properly.

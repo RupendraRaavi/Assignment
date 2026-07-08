@@ -1,0 +1,4 @@
+Subject: Excel Performance Lag and Memory Surge
+
+Body:
+Dear Support Team, Excel becomes unresponsive during analytics processes, probably due to elevated memory consumption caused by large datasets and intricate machine learning Python integrations. Restarting Excel or rebooting the computer temporarily resolves the problem. Kindly help us address this performance issue swiftly.

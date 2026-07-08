@@ -1,0 +1,8 @@
+Subject: Service Performance Concern
+
+Body:
+Dear Customer Support Team,
+
+I hope this message finds you well. I am reaching out to highlight a performance problem currently affecting the Cloud SaaS platform. Over the past few days, I have observed a notable decline in responsiveness and overall speed, which is disrupting daily workflows.
+
+Specifically, tasks that normally complete within seconds are taking significantly longer, sometimes several minutes. This lag impacts individual user actions and automated processes that depend on prompt responses.

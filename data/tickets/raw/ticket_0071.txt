@@ -1,0 +1,8 @@
+Subject: Critical Service Disruption in Telehealth
+
+Body:
+Dear Customer Support,
+
+I am submitting a report regarding a major interruption currently impacting access to telehealth services. The disruption appears to originate from either a network malfunction or a possible cybersecurity event. I have already performed preliminary troubleshooting, such as confirming network connections and examining security logs, but access still remains blocked.
+
+This disruption is causing significant difficulties, hindering patients and healthcare professionals from using vital telemedicine solutions.

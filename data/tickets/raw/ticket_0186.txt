@@ -1,0 +1,8 @@
+Subject: Widespread System Failures Disrupting EMR Telehealth Services
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report concerning a serious problem impacting several desktop applications within the facility. There have been extensive system failures that have significantly interrupted Electronic Medical Records (EMR) telehealth operations. This issue has greatly hindered our capacity to deliver prompt and efficient patient care.
+
+From our observations, these outages started shortly after recent modifications to the network configuration. While we cannot confirm with certainty, we suspect that the recent changes may be related.

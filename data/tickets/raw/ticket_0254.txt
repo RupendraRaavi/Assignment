@@ -1,0 +1,8 @@
+Subject: Problems with RAID Controller Device Connectivity
+
+Body:
+Dear Support Team,
+
+I am reaching out to request help with ongoing problems related to the connection of my RAID controller device. Over the past several weeks, I have observed sporadic failures in device recognition and frequent disconnections, which significantly impair system performance and compromise data integrity.
+
+The RAID controller occasionally loses communication with the connected drives, leading to degraded RAID configurations and occasional system crashes. I have already performed basic troubleshooting, such as inspecting cables.

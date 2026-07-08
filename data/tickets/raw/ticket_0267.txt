@@ -1,0 +1,8 @@
+Subject: Questions About Integration Resources
+
+Body:
+Dear Customer Support Team,
+
+I trust this message reaches you well. I am writing to request detailed information about the available documentation, support tools, and best practices for connecting the SaaS platform with external devices and third-party services listed within the product environment.
+
+As our organization aims to improve operational efficiency through platform integration, it is essential for us to fully understand the possibilities and limitations involved. We are particularly interested in official manuals, API documentation, SDKs, and developer resources.

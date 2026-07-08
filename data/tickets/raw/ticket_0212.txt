@@ -1,0 +1,8 @@
+Subject: Investigation of Sporadic Service Interruptions
+
+Body:
+Dear Customer Support Team,
+
+I am writing to report a critical problem involving sporadic outages experienced across several products hosted on our cloud-based SaaS platform. The issue seems to be impacting system availability and performance, significantly disrupting our operations.
+
+The root cause appears to be related to possible failures in Kubernetes orchestration errors within the CI/CD pipeline. During initial troubleshooting, we thoroughly reviewed service logs and identified irregularities that provide conclusive evidence for pinpointing the underlying problem.

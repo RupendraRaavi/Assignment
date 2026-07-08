@@ -1,0 +1,6 @@
+Subject: VPN Connection Issue
+
+Body:
+Dear Support Team,
+
+We are encountering a failure in VPN-router connectivity that is impacting several devices, including essential remote telemedicine systems and EMR integrations. Despite rebooting the affected devices and attempting a router reset, the problem remains unresolved. We suspect that recent modifications to network settings may have caused firmware inconsistencies. This disruption is critically affecting our operations, and we urgently need assistance to identify and fix the root cause. Kindly advise on further troubleshooting steps.

@@ -1,0 +1,11 @@
+Subject: Inquiry for Guidance on Smart Water Leak Detector Sensor Integration
+
+Body:
+Dear Customer Support,
+
+I am seeking comprehensive instructions for configuring and integrating the Smart Water Leak Detectors within a healthcare setting. Specifically, I require details on compliance considerations related to connecting with EMR and PACS systems to guarantee continuous, round-the-clock monitoring. Assistance with technical documentation to facilitate a smooth integration process would be highly valued.
+
+Thank you for your support.
+
+Best regards,
+[Your Name]

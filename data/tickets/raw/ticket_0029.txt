@@ -1,0 +1,8 @@
+Subject: Urgent: Ongoing System Failures Disrupting EMR/PACS Telehealth Services
+
+Body:
+Dear Customer Support Team,
+
+We are facing repeated system failures that are significantly impairing EMR/PACS integrations as well as telemedicine platforms. Despite our prompt attempts to restart the affected equipment and activate incident response procedures, the problems persist and continue to interfere with essential healthcare functions.
+
+Our preliminary investigations indicate that the underlying issues might be related to hardware malfunctions or possible security breaches. We have taken immediate measures to isolate the affected areas, but the systems are still not stable.

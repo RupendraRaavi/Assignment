@@ -1,0 +1,10 @@
+Subject: Camera Connection Problems
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to request help with ongoing connection problems with my smart-home camera. Over the past few weeks, the device frequently disconnects from the network, disrupting its operation and preventing me from monitoring my home remotely. This issue has become increasingly annoying and diminishes the effectiveness of my security setup.
+
+The problem appears in various ways: sometimes the camera shows as offline in the app, and at other times, the video feed cuts out intermittently. I have already tried basic troubleshooting steps, such as restarting the camera, rebooting the router, and updating the firmware, but the issue persists.
+
+Please advise on additional measures I can take to resolve this problem.

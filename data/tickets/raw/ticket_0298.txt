@@ -1,0 +1,8 @@
+Subject: Request for Updates on SaaS Platform Process Enhancements
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to request updates on the existing procedures of the SaaS platform, with a particular emphasis on strengthening collaboration among Agile teams such as Product, Backend, Frontend, DevOps, QA, and UX/UI. The objective is to boost scalability, security, system availability, and ensure proper multi-tenant separation.
+
+At present, the coordination among these squads could be improved to better align their efforts towards key goals. By updating these processes, I hope to establish more transparent communication channels.

@@ -1,0 +1,8 @@
+Subject: Connectivity Problems with Printer on MacBook Pro
+
+Body:
+Dear Support Team,
+
+I am reporting a recurring issue with the Laser Printer when printing from MacBook Pros running macOS 15. Several team members have recently encountered this problem, which appears to be connected to the latest macOS 15 system updates.
+
+We believe the root cause might be a driver compatibility issue due to the updated operating systems or printer firmware. To troubleshoot, we have restarted the printers and MacBook devices, reinstalled the printer drivers, and verified configurations.

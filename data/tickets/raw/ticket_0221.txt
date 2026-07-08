@@ -1,0 +1,8 @@
+Subject: Printing Ink Malfunction
+
+Body:
+Dear Customer Support,
+
+I am facing an issue where my printer releases excessive ink droplets onto the Logitech StreamCam. This problem began after recent firmware updates. I believe it may be due to a conflict with system drivers. I have already attempted reinstalling the drivers and resetting the StreamCam device, but the issue remains.
+
+Could you please help troubleshoot this problem? It is significantly disrupting my workflow, and I would appreciate guidance on resolving it, particularly regarding compatibility concerns.

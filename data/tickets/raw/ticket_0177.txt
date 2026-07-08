@@ -1,0 +1,8 @@
+Subject: Immediate Assistance Required for SaaS Platform Issue
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a recent operational problem with our cloud-based SaaS platform that has impacted our services. Since the issue commenced, we have encountered sporadic outages and notable declines in performance, which hinder our ability to serve clients effectively. The problem began roughly two days ago and has persisted despite initial troubleshooting attempts.
+
+We verified our network connections and confirmed that the issue is confined to our local environment. The platform's responsiveness has been unreliable, with prolonged loading times.

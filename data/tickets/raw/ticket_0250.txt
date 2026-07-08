@@ -1,0 +1,8 @@
+Subject: Request for Certification Documentation
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to request comprehensive documentation concerning the compliance standards for the Smart-Security Camera IoT devices, particularly focusing on key security and privacy protocols. I am especially interested in understanding how these devices meet the requirements of HIPAA, GDPR, and ISO 27001. This information is vital for evaluating their compatibility with healthcare systems and ensuring secure remote monitoring capabilities.
+
+Could you please provide detailed information on the measures and protocols your products employ to meet these standards? This should include relevant documentation or certifications.

@@ -1,0 +1,211 @@
+{
+  "sample_size": 10,
+  "category_accuracy": 0.3,
+  "grouped_category_accuracy": 0.7,
+  "category_groups": {
+    "Technical Support": "Technical",
+    "IT Support": "Technical",
+    "Product Support": "Technical",
+    "Service Outages and Maintenance": "Technical",
+    "Billing and Payments": "Billing",
+    "Sales and Pre-Sales": "Sales",
+    "Returns and Exchanges": "Returns",
+    "Customer Service": "General",
+    "General Inquiry": "General",
+    "Human Resources": "General"
+  },
+  "category_rows": [
+    {
+      "ticket_id": "ticket_0001",
+      "gold_category": "Technical Support",
+      "predicted_category": "Service Outages and Maintenance",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0002",
+      "gold_category": "Returns and Exchanges",
+      "predicted_category": "Sales and Pre-Sales",
+      "correct": false,
+      "gold_group": "Returns",
+      "predicted_group": "Sales",
+      "group_correct": false
+    },
+    {
+      "ticket_id": "ticket_0003",
+      "gold_category": "Billing and Payments",
+      "predicted_category": "Billing and Payments",
+      "correct": true,
+      "gold_group": "Billing",
+      "predicted_group": "Billing",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0004",
+      "gold_category": "Sales and Pre-Sales",
+      "predicted_category": "Sales and Pre-Sales",
+      "correct": true,
+      "gold_group": "Sales",
+      "predicted_group": "Sales",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0005",
+      "gold_category": "Technical Support",
+      "predicted_category": "Sales and Pre-Sales",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Sales",
+      "group_correct": false
+    },
+    {
+      "ticket_id": "ticket_0006",
+      "gold_category": "Service Outages and Maintenance",
+      "predicted_category": "Service Outages and Maintenance",
+      "correct": true,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0007",
+      "gold_category": "Technical Support",
+      "predicted_category": "IT Support",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0008",
+      "gold_category": "Product Support",
+      "predicted_category": "IT Support",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0009",
+      "gold_category": "IT Support",
+      "predicted_category": "Technical Support",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Technical",
+      "group_correct": true
+    },
+    {
+      "ticket_id": "ticket_0010",
+      "gold_category": "Product Support",
+      "predicted_category": "Sales and Pre-Sales",
+      "correct": false,
+      "gold_group": "Technical",
+      "predicted_group": "Sales",
+      "group_correct": false
+    }
+  ],
+  "summary_samples": [
+    {
+      "ticket_id": "ticket_0001",
+      "summary": "The customer cannot access their account settings because the management portal is offline. They need an update on the outage, an estimated resolution time, and any alternative ways to manage their account."
+    },
+    {
+      "ticket_id": "ticket_0002",
+      "summary": "The customer needs detailed information about the smart home integration products' compatibility with popular platforms like Amazon Alexa, Google Assistant, and Apple."
+    },
+    {
+      "ticket_id": "ticket_0003",
+      "summary": "The customer needs clarification on their billing and payment procedures due to observed inconsistencies. They are requesting details on their billing cycle (start and end dates), accepted payment options, and any potential extra charges."
+    }
+  ],
+  "entity_example": {
+    "ticket_id": "ticket_0001",
+    "result": {
+      "entities": [
+        {
+          "name": "Subject",
+          "type": "OTHER"
+        },
+        {
+          "name": "Account Disruption",
+          "type": "OTHER"
+        },
+        {
+          "name": "account management portal",
+          "type": "OTHER"
+        },
+        {
+          "name": "Body",
+          "type": "OTHER"
+        },
+        {
+          "name": "Customer Support Team",
+          "type": "ORGANIZATION"
+        },
+        {
+          "name": "problem",
+          "type": "OTHER"
+        },
+        {
+          "name": "outage",
+          "type": "OTHER"
+        },
+        {
+          "name": "times",
+          "type": "OTHER"
+        },
+        {
+          "name": "account settings",
+          "type": "OTHER"
+        },
+        {
+          "name": "inconvenience",
+          "type": "OTHER"
+        },
+        {
+          "name": "access",
+          "type": "OTHER"
+        },
+        {
+          "name": "browsers",
+          "type": "OTHER"
+        },
+        {
+          "name": "devices",
+          "type": "CONSUMER_GOOD"
+        },
+        {
+          "name": "issue",
+          "type": "OTHER"
+        },
+        {
+          "name": "resolution",
+          "type": "OTHER"
+        },
+        {
+          "name": "account",
+          "type": "OTHER"
+        },
+        {
+          "name": "downtime",
+          "type": "EVENT"
+        },
+        {
+          "name": "ways",
+          "type": "OTHER"
+        },
+        {
+          "name": "outage status",
+          "type": "OTHER"
+        },
+        {
+          "name": "update",
+          "type": "OTHER"
+        }
+      ],
+      "sentiment_score": -0.4
+    }
+  }
+}

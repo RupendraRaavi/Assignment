@@ -1,0 +1,8 @@
+Subject: Request for Integration Assistance
+
+Body:
+Dear Customer Support Team,
+
+I hope this message finds you well. I am currently in the process of integrating the Smart-Türklingel video doorbells with Google Nest Wifi Routers into our existing Data Engineering infrastructure. Our objective is to enable secure, real-time analytics and automated monitoring to improve operational efficiency and security.
+
+We would greatly value comprehensive guidance on the integration process, including suggested APIs, security measures, and configuration options to ensure smooth data transmission.

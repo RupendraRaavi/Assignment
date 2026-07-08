@@ -1,0 +1,8 @@
+Subject: Urgent: Technical Issue Disrupting Campaign Performance Metrics Analysis
+
+Body:
+Dear Customer Support Team,
+
+We are currently facing a major technical problem that is disrupting the analysis of campaign performance data. We suspect that there may be data corruption at the data lake level as the root cause. We have already performed initial troubleshooting, such as testing APIs and rerunning data synchronization processes, but the problem remains unresolved.
+
+This disruption critically impacts the accuracy and reliability of our performance data, which in turn affects our decision-making and campaign optimization efforts. We request immediate assistance.

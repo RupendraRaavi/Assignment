@@ -1,0 +1,8 @@
+Subject: Request for CI/CD Pipeline Documentation
+
+Body:
+Dear Customer Support Team,
+
+I hope this message finds you well. I am reaching out to request detailed documentation related to the CI/CD pipeline employed in the current project. Comprehensive information on setup procedures, configurations, and best practices would be immensely helpful for our development team to optimize workflows and ensure seamless deployment processes.
+
+In particular, I am interested in understanding the steps involved in the pipeline, the tools and technologies integrated, as well as recommended guidelines for maintenance and troubleshooting. Additionally, if there are sample configuration templates available, please share those as well.

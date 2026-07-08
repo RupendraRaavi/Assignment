@@ -1,0 +1,8 @@
+Subject: Security Alert: EMR/PACS Integration Compromised
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to report a recent security breach related to the integration of Electronic Medical Records (EMR) with the Picture Archiving and Communication System (PACS). Routine continuous monitoring by the Security Operations Center (SOC) has identified a potential vulnerability that could compromise the confidentiality and integrity of patient information.
+
+Initial investigations and evaluations have already been carried out by the SOC team. At this stage, they have confirmed active threats exploiting this weakness.

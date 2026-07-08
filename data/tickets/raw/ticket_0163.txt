@@ -1,0 +1,8 @@
+Subject: Critical Security Breach Impacting EMR Integration Platform
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a severe security breach identified within the EMR/PACS integration framework. The potential intrusion appears to stem from vulnerabilities possibly introduced during recent software updates. Despite launching an immediate 24/7 monitoring and an extensive penetration test to determine the root cause, our investigations have yet to pinpoint the exact origin of the issue.
+
+Considering the sensitive nature of the data involved and the critical role of this integration in daily operations,

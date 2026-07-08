@@ -1,0 +1,8 @@
+Subject: Urgent Security Breach Impacting Healthcare System Integrations
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a critical security breach identified within the healthcare infrastructure. Unusual network activities have been observed, seemingly associated with compromised login credentials. The incident impacts the integration of Electronic Medical Records (EMR), the Picture Archiving and Communication System (PACS), as well as several IoT devices connected to the network.
+
+Our Incident Response Team has already begun monitoring and implementing containment measures to reduce potential damage. However,

@@ -1,0 +1,8 @@
+Subject: Audio Hardware Detected
+
+Body:
+Dear Customer Support Team,
+
+I am reaching out to request help with a problem I am facing on my PC. Recently, the audio hardware is no longer being recognized by the system. Despite several troubleshooting efforts, such as reconnecting the device, updating the drivers, and restarting the computer, the issue persists. This problem has made the audio output completely unusable, impacting my ability to listen to media and participate in video calls.
+
+I have checked the Device Manager, and the audio hardware appears in the list of devices, with the connections confirmed.

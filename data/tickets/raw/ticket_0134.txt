@@ -1,0 +1,8 @@
+Subject: Immediate Attention Needed: IoT Network Security Concerns
+
+Body:
+Dear Customer Support Team,
+
+I am submitting a report regarding a critical problem impacting several IoT devices connected to the network. Over the past few days, there have been recurring connectivity issues along with numerous security notifications. These events are causing considerable operational disruptions and raise fears of potential unauthorized access or misconfigurations within the network.
+
+Initially, I suspected that the issue might be limited to certain devices due to temporary network instability. To resolve this, I tried standard troubleshooting procedures.

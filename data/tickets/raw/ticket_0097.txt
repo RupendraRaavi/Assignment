@@ -1,0 +1,8 @@
+Subject: Critical Alert: Fault in Automated Portfolio Rebalancing System
+
+Body:
+Dear Support Team,
+
+I am reaching out to highlight an urgent problem with the automated rebalancing component within our integrated portfolio management platform. Over recent days, I've noticed unusual behaviors from the system, which have resulted in incorrect asset distributions that diverge from our established investment plans.
+
+In particular, the system seems unable to carry out scheduled rebalancing transactions, and although transactions are processed, they do not match our target asset proportions. This malfunction jeopardizes our investment outcomes and requires immediate attention.
